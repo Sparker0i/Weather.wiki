@@ -11,4 +11,4 @@ The easiest way is to use the https URL:
 
 or if you have ssh set up you can use that URL instead:
 
-git remote add upstream git@github.Sparker0i/Weather.git
+> git remote add upstream git@github.Sparker0i/Weather.git
