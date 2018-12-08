@@ -7,8 +7,8 @@ When a repository is cloned, it has a default remote called origin that points t
 
 The easiest way is to use the https URL:
 
-> git remote add upstream https://github.com/Sparker0i/Weather.git
+`git remote add upstream https://github.com/Sparker0i/Weather.git`
 
 or if you have ssh set up you can use that URL instead:
 
-> git remote add upstream git@github.Sparker0i/Weather.git
+`git remote add upstream git@github.Sparker0i/Weather.git`
